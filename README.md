@@ -6,9 +6,8 @@ Entry for [One Percent, One Last Line](https://make.fun/bounty/u-luna-dev-one-pe
 ![Rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/qingwaUU/hello-not-cousin/rank.svg)
 ![Reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/qingwaUU/hello-not-cousin/reward.svg)
 
-A phone at 1% battery spends its last percent on a confession: all those
-times it "died" to help its owner dodge calls, it was only playing dead.
-This time it's real.
+A phone at 1% battery delivers its dramatic final line as the boss texts
+"quick call?": for once, the meeting really will be quick.
 
 ## Run
 

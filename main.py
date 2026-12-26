@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One Percent, One Last Line - a dying phone confesses it used to play dead.
+"""One Percent, One Last Line - at 1%, a dying phone finally ends a meeting on time.
 
 Writes the one-line entry to /output/entry.txt (UTF-8, under 160 chars).
 Pure Python standard library, no third-party dependencies.
@@ -7,8 +7,8 @@ Pure Python standard library, no third-party dependencies.
 import os
 
 LINE = (
-    "Confession at 1%: I wasn't dead when you dodged those calls. "
-    "I was playing dead for you. This time it's real."
+    "Your boss just texted \"quick call?\" and I'm at 1% "
+    "\u2014 for once, the meeting really will be quick."
 )
 
 
